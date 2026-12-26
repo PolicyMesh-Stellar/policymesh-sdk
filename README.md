@@ -24,7 +24,8 @@ TypeScript ESM SDK, Soroban `HostError` pre-flight simulator, `policymesh sim` C
 | **`duress-policy`** | `CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW` |
 | **`agent-spend-cap`** | `CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA` |
 
-Full documentation: **[policymesh-stellar.github.io](https://policymesh-stellar.github.io)**
+Full documentation: **[policymesh-stellar.github.io](https://policymesh-stellar.github.io)**  
+Live MPP 402 Watchtower (Stellar Testnet): **[https://policymesh-watchtower.onrender.com/api/health](https://policymesh-watchtower.onrender.com/api/health)**
 
 ### One-Click Deploy (Watchtower on Render)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/PolicyMesh-Stellar/policymesh-sdk)
