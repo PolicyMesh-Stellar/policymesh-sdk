@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/logo.png" alt="PolicyMesh Logo" width="96" />
+</p>
+
 # PolicyMesh SDK & MPP 402 Watchtower
 
 [![TypeScript CI](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml/badge.svg)](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml)
