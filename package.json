@@ -39,12 +39,13 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "@stellar/mpp": "latest",
-    "@stellar/stellar-sdk": "^14.0.0",
+    "@stellar/mpp": "^0.7.1",
+    "@stellar/stellar-sdk": "^15.1.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^5.1.0",
-    "mppx": "latest"
+    "mppx": "^0.6.29",
+    "viem": "^2.53.1"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
