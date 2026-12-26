@@ -29,11 +29,11 @@
     "watchtower",
     "policy-as-code"
   ],
-  "author": "techAlhaji",
+  "author": "PolicyMesh-Stellar",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/techAlhaji/policymesh-sdk.git"
+    "url": "https://github.com/PolicyMesh-Stellar/policymesh-sdk.git"
   },
   "engines": {
     "node": ">=22.0.0"

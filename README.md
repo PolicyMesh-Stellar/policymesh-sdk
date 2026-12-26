@@ -1,9 +1,9 @@
 # PolicyMesh SDK & MPP 402 Watchtower
 
-[![TypeScript CI](https://github.com/techAlhaji/policymesh-sdk/actions/workflows/ts-ci.yml/badge.svg)](https://github.com/techAlhaji/policymesh-sdk/actions/workflows/ts-ci.yml)
+[![TypeScript CI](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml/badge.svg)](https://github.com/PolicyMesh-Stellar/policymesh-sdk/actions/workflows/ts-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-TypeScript SDK, Soroban `HostError` pre-flight simulator, CLI, and **MPP 402 Charge Mode Watchtower** server & client for [PolicyMesh](https://github.com/techAlhaji/policymesh-contracts) Smart Account policies on Stellar.
+TypeScript SDK, Soroban `HostError` pre-flight simulator, CLI, and **MPP 402 Charge Mode Watchtower** server & client for [PolicyMesh](https://github.com/PolicyMesh-Stellar/policymesh-contracts) Smart Account policies on Stellar.
 
 ## Modules
 
@@ -36,9 +36,9 @@ node dist/cli/index.js sim \
 ```
 
 ## Ecosystem Repositories
-- **Contracts:** [`techAlhaji/policymesh-contracts`](https://github.com/techAlhaji/policymesh-contracts)
-- **TypeScript SDK & MPP 402 Watchtower:** [`techAlhaji/policymesh-sdk`](https://github.com/techAlhaji/policymesh-sdk)
-- **Web Studio & Attack Sandbox:** [`techAlhaji/policymesh-studio`](https://github.com/techAlhaji/policymesh-studio)
+- **Contracts:** [`PolicyMesh-Stellar/policymesh-contracts`](https://github.com/PolicyMesh-Stellar/policymesh-contracts)
+- **TypeScript SDK & MPP 402 Watchtower:** [`PolicyMesh-Stellar/policymesh-sdk`](https://github.com/PolicyMesh-Stellar/policymesh-sdk)
+- **Web Studio & Attack Sandbox:** [`PolicyMesh-Stellar/policymesh-studio`](https://github.com/PolicyMesh-Stellar/policymesh-studio)
 
 ## Security
 This software is **unaudited**. Never commit `.env` files or Mainnet secret keys. See [SECURITY.md](SECURITY.md).
