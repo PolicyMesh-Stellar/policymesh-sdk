@@ -1,0 +1,56 @@
+{
+  "name": "@policymesh/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK, Soroban HostError pre-flight simulator, CLI, and MPP 402 Charge Watchtower for PolicyMesh Smart Account policies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "policymesh": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "watchtower": "node dist/watchtower/server.js"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "smart-accounts",
+    "mpp",
+    "x402",
+    "watchtower",
+    "policy-as-code"
+  ],
+  "author": "techAlhaji",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/techAlhaji/policymesh-sdk.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@stellar/mpp": "latest",
+    "@stellar/stellar-sdk": "^14.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mppx": "latest"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
