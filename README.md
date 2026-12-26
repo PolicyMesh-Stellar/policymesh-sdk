@@ -24,7 +24,10 @@ TypeScript ESM SDK, Soroban `HostError` pre-flight simulator, `policymesh sim` C
 | **`duress-policy`** | `CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW` |
 | **`agent-spend-cap`** | `CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA` |
 
-Full documentation: [PolicyMesh Docs](https://github.com/PolicyMesh-Stellar/policymesh-contracts/blob/main/docs/SUMMARY.md).
+Full documentation: **[policymesh-stellar.github.io](https://policymesh-stellar.github.io)**
+
+### One-Click Deploy (Watchtower on Render)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/PolicyMesh-Stellar/policymesh-sdk)
 
 ## Quickstart
 
@@ -62,7 +65,7 @@ node dist/cli/index.js sim \
 | **PolicyMesh Core** | [@techAlhaji](https://github.com/techAlhaji) | `ademolabuild@gmail.com` |
 
 ## Contributing & Security
-See [CONTRIBUTING.md](CONTRIBUTING.md) and open [`drips-wave`](https://github.com/PolicyMesh-Stellar/policymesh-sdk/issues?q=is%3Aopen+label%3Adrips-wave) issues. This software is **unaudited** — see [SECURITY.md](SECURITY.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and browse [open issues](https://github.com/PolicyMesh-Stellar/policymesh-sdk/issues) by `area:*` label. This software is **unaudited** — see [SECURITY.md](SECURITY.md).
 
 ## Contributors
 

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: policymesh-watchtower
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run watchtower
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SOROBAN_RPC_URL
+        value: https://soroban-testnet.stellar.org
+      - key: POLICY_REGISTRY_CONTRACT_ID
+        value: CA46AUUJQV6XX3X5NPSGXB5W6ZXKAYCLGGQJWCQHXAIB6UMH4KKIRKRP
+      - key: DURESS_POLICY_CONTRACT_ID
+        value: CDERPYJNBZIAGJ6SIKMGHNR74OBNKUN4CUQTSS5UJN74LSFRPJWY4DAW
+      - key: AGENT_SPEND_CAP_CONTRACT_ID
+        value: CAP54CZFFZRZU62JGECQQY5EKEYFQLZV23L4QZU2ESM432ZOTLQ5XHYA
+      - key: STELLAR_RECIPIENT
+        value: GAD5W725BILZIZPLT4UYYF5RV75HXPY3AZTCEDQR6NYNOP3VLGGXNZFQ
+      - key: WATCHTOWER_PRICE_XLM
+        value: "0.05"
+      - key: MPP_SECRET_KEY
+        generateValue: true
